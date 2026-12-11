@@ -129,7 +129,7 @@
     "@11ty/eleventy": "^3.1.2",
     "@eslint/js": "^10.0.1",
     "@uncenter/eleventy-plugin-toc": "^2.1.2",
-    "eslint": "^10.9.1",
+    "eslint": "^10.16.0",
     "globals": "^17.11.0",
     "markdown-it-anchor": "^9.2.0"
   }
